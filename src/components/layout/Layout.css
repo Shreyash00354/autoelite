@@ -1,0 +1,12 @@
+.layout-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex-grow: 1;
+    /* Add padding top to account for fixed navbar */
+    padding-top: 5rem;
+    width: 100%;
+}
